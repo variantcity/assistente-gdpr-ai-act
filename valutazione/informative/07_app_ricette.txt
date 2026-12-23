@@ -1,0 +1,9 @@
+Ricettario Inventato - la nostra promessa sui dati
+
+L'app è gestita da Ricettario Inventato di Maria Esempio, raggiungibile scrivendo a ciao@ricettario.example.
+Registriamo e-mail, preferenze alimentari e ricette salvate così da suggerirti piatti adatti e tenere sincronizzati i tuoi dispositivi. Lo facciamo in forza dell'accordo che accetti creando l'account; per le allergie, invece, ci serve il tuo permesso esplicito, che puoi togliere quando vuoi dalle impostazioni.
+I suggerimenti nascono da un sistema che assegna più peso agli ingredienti che cerchi spesso.
+L'azienda che ospita i nostri server, in Irlanda, può accedere alle informazioni solo per la manutenzione.
+Se elimini l'account, cancelliamo tutto entro trenta giorni.
+Puoi domandarci una copia dei tuoi dati, farli aggiornare o rimuovere, bloccarne temporaneamente l'utilizzo, dire no a un certo uso e riceverli in un file da caricare altrove.
+Non sei soddisfatto? L'autorità garante italiana accoglie le segnalazioni degli utenti.

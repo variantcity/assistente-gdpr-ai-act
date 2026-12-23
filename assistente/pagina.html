@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assistente GDPR e AI Act</title>
+<style>
+:root{--carta:#f6f7f5;--foglio:#fff;--inchiostro:#1b2420;--tenue:#5a665f;--riga:#d5dbd6;--accento:#175c4c;--su-accento:#fff;
+--rosso:#a8261c;--giallo:#805600;--verde:#1d6b3a;--grigio:#5a665f}
+@media (prefers-color-scheme:dark){:root{--carta:#141917;--foglio:#1c2320;--inchiostro:#e6ebe7;--tenue:#a2ada6;--riga:#36403b;
+--accento:#7cc9b2;--su-accento:#0f1f1a;--rosso:#f29a90;--giallo:#e5bd62;--verde:#86d1a0;--grigio:#a2ada6}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--carta);color:var(--inchiostro);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+.pagina{max-width:860px;margin:0 auto;padding:28px 20px 64px}
+h1{font:600 1.75rem/1.2 Georgia,"Times New Roman",serif;margin:0 0 4px}
+h2{font:600 1.25rem/1.3 Georgia,"Times New Roman",serif;margin:0 0 6px}
+h3{font-size:1rem;margin:22px 0 8px}
+p{margin:0 0 12px}.tenue{color:var(--tenue)}
+[role=tablist]{display:flex;flex-wrap:wrap;gap:4px 22px;border-bottom:1px solid var(--riga);margin:22px 0 24px}
+[role=tab]{background:none;border:0;border-bottom:3px solid transparent;color:var(--tenue);font:inherit;padding:8px 0;cursor:pointer}
+[role=tab][aria-selected=true]{color:var(--inchiostro);border-color:var(--accento);font-weight:600}
+label{display:block;font-weight:600;margin:14px 0 4px}
+label.scelta{font-weight:400;display:flex;gap:10px;align-items:flex-start;margin:0;padding:9px 0}
+label.scelta input{margin-top:5px;flex:none}
+input[type=text],textarea,select{width:100%;font:inherit;color:inherit;background:var(--foglio);border:1px solid var(--riga);border-radius:6px;padding:10px 12px}
+textarea{min-height:110px;resize:vertical}
+:focus-visible{outline:3px solid var(--accento);outline-offset:2px}
+button.azione{font:inherit;font-weight:600;background:var(--accento);color:var(--su-accento);border:1px solid var(--accento);border-radius:6px;padding:10px 18px;cursor:pointer}
+button.secondario{background:transparent;color:var(--accento)}
+button:disabled{opacity:.55;cursor:wait}
+.riga{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}
+.due{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0 18px}
+.esito{margin-top:24px}.esito:empty{display:none}
+.risposta{white-space:pre-wrap;font-size:1.06rem;border-top:1px solid var(--riga);padding-top:16px}
+.avviso{border:1px solid var(--giallo);border-radius:6px;padding:10px 14px;margin:14px 0}
+.errore{border-color:var(--rosso)}
+.voce{display:grid;grid-template-columns:104px 1fr;gap:4px 16px;padding:13px 0;border-top:1px solid var(--riga)}
+.stato{font-weight:700}.rosso{color:var(--rosso)}.giallo{color:var(--giallo)}.verde{color:var(--verde)}.grigio{color:var(--grigio)}
+.voce p{margin:2px 0}blockquote{margin:6px 0 0;padding-left:12px;border-left:2px solid var(--riga);color:var(--tenue)}
+details{border-top:1px solid var(--riga);padding:10px 0}summary{cursor:pointer}details div{white-space:pre-wrap;padding:8px 0;color:var(--tenue)}
+fieldset{border:0;padding:0;margin:0}legend{font-weight:600;padding:18px 0 4px}
+.trattamento{border-top:2px solid var(--riga);margin-top:22px;padding-top:14px}
+ul{padding-left:20px;margin:8px 0}li{margin:4px 0}
+footer{margin-top:44px;border-top:1px solid var(--riga);padding-top:14px;font-size:.9rem;color:var(--tenue)}
+@media(max-width:520px){.voce{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="pagina">
+<header><h1>Assistente GDPR e AI Act</h1><p class="tenue">Tutto resta su questo computer.</p></header>
+<div role="tablist" aria-label="Strumenti">
+<button role="tab" id="t-chiedi" aria-controls="chiedi" aria-selected="true">Fai una domanda</button>
+<button role="tab" id="t-semaforo" aria-controls="semaforo" aria-selected="false" tabindex="-1">Controlla un'informativa</button>
+<button role="tab" id="t-classifica" aria-controls="classifica" aria-selected="false" tabindex="-1">Classifica un sistema di IA</button>
+<button role="tab" id="t-registro" aria-controls="registro" aria-selected="false" tabindex="-1">Registro dei trattamenti</button>
+</div>
+<main>
+<section role="tabpanel" id="chiedi" aria-labelledby="t-chiedi">
+<form><h2>Fai una domanda</h2>
+<label for="domanda">Domanda</label>
+<textarea id="domanda" placeholder="Entro quanto tempo devo notificare un data breach?" required></textarea>
+<label class="scelta"><input type="checkbox" id="solo-ricerca"><span>Mostra solo gli articoli, senza risposta del modello (non serve Ollama)</span></label>
+<div class="riga"><button class="azione">Chiedi</button></div></form>
+<div class="esito" aria-live="polite"></div>
+</section>
+<section role="tabpanel" id="semaforo" aria-labelledby="t-semaforo" hidden>
+<form><h2>Controlla un'informativa</h2>
+<p class="tenue">Confronta il testo con le informazioni richieste dagli articoli 13 e 14 del GDPR.</p>
+<label for="file">File (.pdf, .html, .txt)</label><input type="file" id="file" accept=".pdf,.html,.htm,.txt,.md">
+<label for="testo">Oppure incolla il testo</label><textarea id="testo"></textarea>
+<div class="due"><div><label for="raccolta">Da dove arrivano i dati</label><select id="raccolta"><option value="diretta">Dalla persona stessa (art. 13)</option><option value="indiretta">Da altri (art. 14)</option></select></div>
+<div><label for="metodo-s">Come controllare</label><select id="metodo-s"><option value="parole">Regole, veloce</option><option value="modello">Modello di IA (serve Ollama)</option></select></div></div>
+<div class="riga"><button class="azione">Controlla</button></div></form>
+<div class="esito" aria-live="polite"></div>
+</section>
+<section role="tabpanel" id="classifica" aria-labelledby="t-classifica" hidden>
+<form><h2>Classifica un sistema di IA</h2>
+<p class="tenue">Descrivi il sistema per avere un suggerimento, poi conferma le voci del questionario: è il questionario a decidere il livello.</p>
+<label for="descrizione">Che cosa fa, per chi e su quali persone</label>
+<textarea id="descrizione" placeholder="Un software legge i curriculum e ordina i candidati per l'assunzione."></textarea>
+<label for="metodo-c">Come suggerire</label><select id="metodo-c"><option value="parole">Regole, veloce</option><option value="modello">Modello di IA (serve Ollama)</option></select>
+<div class="riga"><button class="azione secondario" type="button" id="suggerisci">Suggerisci le voci</button></div>
+<div id="suggerimento" aria-live="polite"></div>
+<div id="questionario"></div>
+<div class="riga"><button class="azione">Calcola il livello</button></div></form>
+<div class="esito" aria-live="polite"></div>
+</section>
+<section role="tabpanel" id="registro" aria-labelledby="t-registro" hidden>
+<form><h2>Registro dei trattamenti</h2>
+<p class="tenue">Prepara una bozza con le voci dell'articolo 30, paragrafo 1, del GDPR. Le risposte non vengono salvate: scarica il file alla fine.</p>
+<div id="titolare"></div><div id="trattamenti"></div>
+<div class="riga"><button class="azione secondario" type="button" id="aggiungi">Aggiungi un trattamento</button><button class="azione">Prepara la bozza</button></div></form>
+<div class="esito" aria-live="polite"></div>
+</section>
+</main>
+<footer>Strumento di studio. Fanno fede solo i testi pubblicati nella Gazzetta ufficiale; la valutazione finale spetta a una persona.</footer>
+</div>
+<script>
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+// Tutto il testo passa da textContent: un documento caricato non può inserire codice nella pagina.
+function el(tag,attr={},...figli){const e=document.createElement(tag);for(const[k,v]of Object.entries(attr))k==='class'?e.className=v:e.setAttribute(k,v);e.append(...figli.filter(f=>f!==''&&f!=null));return e}
+async function api(nome,dati){let r;try{r=await fetch('/api/'+nome,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(dati)})}catch{throw new Error('Il programma non risponde: controlla che sia ancora aperto nel terminale.')}
+const j=await r.json();if(!r.ok)throw new Error(j.errore);return j}
+const errore=e=>el('p',{class:'avviso errore'},e.message);
+async function esegui(bottone,uscita,lavoro){const testo=bottone.textContent;bottone.disabled=true;bottone.textContent='Attendi…';
+try{uscita.replaceChildren(...await lavoro())}catch(e){uscita.replaceChildren(errore(e))}finally{bottone.disabled=false;bottone.textContent=testo}}
+function modulo(id,lavoro){const s=$('#'+id);$('form',s).addEventListener('submit',e=>{e.preventDefault();esegui($('button.azione:not([type=button])',s),$('.esito',s),lavoro)})}
+
+const schede=$$('[role=tab]');
+function apri(t,fuoco){schede.forEach(x=>{const si=x===t;x.setAttribute('aria-selected',si);x.tabIndex=si?0:-1;$('#'+x.getAttribute('aria-controls')).hidden=!si});if(fuoco)t.focus()}
+schede.forEach((t,i)=>{t.onclick=()=>apri(t);t.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d)apri(schede[(i+d+schede.length)%schede.length],true)}});
+
+modulo('chiedi',async()=>{const r=await api('chiedi',{domanda:$('#domanda').value,solo_ricerca:$('#solo-ricerca').checked});
+return[r.testo?el('div',{class:'risposta'},r.testo):'',r.avviso?el('p',{class:'avviso'},'Attenzione: '+r.avviso):'',el('h3',{},r.fonti.length?'Passaggi consultati':'Nessun passaggio trovato'),
+...r.fonti.map(f=>el('details',{},el('summary',{},el('strong',{},f.citazione),' '+f.titolo),el('div',{},f.testo)))].filter(Boolean)});
+
+const STATI={rosso:'Manca?',giallo:'Incompleta',grigio:'Se serve',verde:'Presente'};
+modulo('semaforo',async()=>{const f=$('#file').files[0],d={testo:$('#testo').value,raccolta:$('#raccolta').value,metodo:$('#metodo-s').value};
+if(f){if(f.size>1e7)throw new Error('File troppo grande (massimo 10 MB).');d.nome=f.name;d.file=await new Promise((ok,no)=>{const l=new FileReader();l.onload=()=>ok(l.result.split(',')[1]||'');l.onerror=()=>no(new Error('File non leggibile.'));l.readAsDataURL(f)})}
+const {esiti}=await api('semaforo',d),ordine=Object.keys(STATI),n=c=>esiti.filter(e=>e.colore===c).length;
+return[el('h3',{},`${n('rosso')} forse mancanti, ${n('giallo')} incomplete, ${n('grigio')} da valutare, ${n('verde')} presenti`),
+...esiti.sort((a,b)=>ordine.indexOf(a.colore)-ordine.indexOf(b.colore)).map(e=>el('div',{class:'voce'},el('div',{class:'stato '+e.colore},STATI[e.colore]),
+el('div',{},el('strong',{},e.voce),el('p',{class:'tenue'},`${e.rif}: ${e.motivo}`),e.frase?el('blockquote',{},e.frase):''))),
+el('p',{class:'avviso'},'Anche se tutte le voci sono presenti, l\'informativa potrebbe non essere conforme: il controllo non valuta se le informazioni sono vere o chiare. Le regole veloci possono non riconoscere testi scritti in modo insolito.')]});
+
+const GRUPPI={vietato:'Pratiche vietate',alto:'Alto rischio',trasparenza:'Obblighi di trasparenza'};let CAT={};
+api('categorie',{}).then(({categorie})=>{for(const[liv,titolo]of Object.entries(GRUPPI))$('#questionario').append(el('fieldset',{},el('legend',{},titolo),
+...categorie.filter(c=>c.livello===liv).map(c=>{CAT[c.id]=c;return el('label',{class:'scelta'},el('input',{type:'checkbox',value:c.id}),el('span',{},el('strong',{},c.nome),el('span',{class:'tenue'},` ${c.rif}. ${c.domanda}`)))})))}).catch(e=>$('#questionario').append(errore(e)));
+$('#suggerisci').onclick=()=>esegui($('#suggerisci'),$('#suggerimento'),async()=>{const r=await api('classifica',{descrizione:$('#descrizione').value,metodo:$('#metodo-c').value}),ids=r.trovate.map(t=>t.id);
+$$('#questionario input').forEach(i=>i.checked=ids.includes(i.value));
+return[el('p',{class:'avviso'},ids.length?`Ho selezionato ${ids.length===1?'una voce':ids.length+' voci'}: ${ids.map(i=>CAT[i].nome).join(', ')}. Controlla comunque tutto l'elenco.`:'Non ho riconosciuto nessuna voce. Non vuol dire che il rischio sia basso: compila il questionario.')]});
+modulo('classifica',async()=>{const ids=$$('#questionario input:checked').map(i=>i.value),r=await api('classifica',{risposte:ids});
+return[el('h3',{},'Livello: '+r.nome),ids.length?'':el('p',{class:'avviso'},'Hai lasciato vuote tutte le voci: il risultato vale solo se le hai davvero escluse una per una.'),...ids.map(i=>el('p',{},el('strong',{},CAT[i].nome),` AI Act, ${CAT[i].rif}.`)),el('ul',{},...r.avvisi.map(a=>el('li',{},a)),el('li',{},'È un orientamento: il risultato dipende dalle risposte date, dalla finalità del sistema e dal tuo ruolo.'))].filter(Boolean)});
+
+const TIT=[['nome','Nome o ragione sociale'],['contatti','Recapiti'],['contitolari','Contitolari, se ci sono'],['rappresentante','Rappresentante nell\'Unione, se c\'è'],['dpo','Recapiti del DPO, se nominato']];
+const TR=[['nome','Nome del trattamento'],['finalita','Scopo'],['interessati','Di chi sono i dati'],['dati','Quali dati'],['destinatari','A chi vengono comunicati'],['trasferimenti','Paesi fuori dallo SEE e garanzie'],['cancellazione','Quando vengono cancellati'],['sicurezza','Misure di sicurezza'],['base_giuridica','Base giuridica (facoltativa)']];
+let conta=0;const campi=(elenco,pre)=>el('div',{class:'due'},...elenco.map(([id,nome])=>el('div',{},el('label',{for:pre+id},nome),el('input',{type:'text',id:pre+id,'data-campo':id}))));
+const leggi=r=>Object.fromEntries($$('[data-campo]',r).map(i=>[i.dataset.campo,i.value]));
+$('#titolare').append(el('h3',{},'Titolare del trattamento'),campi(TIT,'tit-'));
+function aggiungi(){conta++;const b=el('div',{class:'trattamento'},el('h3',{},'Trattamento '+conta),campi(TR,`tr${conta}-`));$('#trattamenti').append(b);return b}
+aggiungi();$('#aggiungi').onclick=()=>$('input',aggiungi()).focus();
+const scarica=(nome,testo,tipo)=>{const a=el('a',{href:URL.createObjectURL(new Blob([testo],{type:tipo})),download:nome});a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1e3)};
+modulo('registro',async()=>{const r=await api('registro',{titolare:leggi($('#titolare')),trattamenti:$$('.trattamento').map(leggi)});
+const m=el('button',{class:'azione',type:'button'},'Scarica il documento'),c=el('button',{class:'azione secondario',type:'button'},'Scarica per Excel (CSV)');
+m.onclick=()=>scarica('registro-trattamenti.md',r.markdown,'text/markdown');c.onclick=()=>scarica('registro-trattamenti.csv','\ufeff'+r.csv,'text/csv');
+return[el('h3',{},r.avvisi.length?'Da completare o verificare':'Bozza pronta'),r.avvisi.length?el('ul',{},...r.avvisi.map(a=>el('li',{},a))):'',el('div',{class:'riga'},m,c)].filter(Boolean)});
+</script>
+</body>
+</html>

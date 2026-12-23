@@ -1,0 +1,28 @@
+{"id": "s01", "descrizione": "Un software legge i curriculum e ordina i candidati per l'assunzione.", "livello": "alto", "gruppo": "sviluppo"}
+{"id": "s02", "descrizione": "Un chatbot risponde ai clienti di un negozio di scarpe.", "livello": "trasparenza", "gruppo": "sviluppo"}
+{"id": "s03", "descrizione": "Un filtro antispam sposta le e-mail indesiderate.", "livello": "minimo", "gruppo": "sviluppo"}
+{"id": "s04", "descrizione": "Una telecamera rileva le emozioni dei dipendenti in ufficio.", "livello": "vietato", "gruppo": "sviluppo"}
+{"id": "s05", "descrizione": "Un comune assegna un punteggio sociale ai cittadini e riduce i servizi a chi ne ha uno basso.", "livello": "vietato", "gruppo": "sviluppo"}
+{"id": "s06", "descrizione": "Un modello valuta se concedere un prestito a una persona.", "livello": "alto", "gruppo": "sviluppo"}
+{"id": "s07", "descrizione": "Un programma analizza le radiografie e suggerisce una diagnosi al medico.", "livello": "alto", "gruppo": "sviluppo"}
+{"id": "s08", "descrizione": "Un'app genera immagini di fantasia per biglietti d'auguri.", "livello": "trasparenza", "gruppo": "sviluppo"}
+{"id": "s09", "descrizione": "Un sistema suggerisce la prossima canzone da ascoltare.", "livello": "minimo", "gruppo": "sviluppo"}
+{"id": "s10", "descrizione": "Un programma raccoglie foto di volti da internet per una banca dati di riconoscimento facciale.", "livello": "vietato", "gruppo": "sviluppo"}
+{"id": "s11", "descrizione": "Un software corregge gli esami degli studenti e assegna il voto.", "livello": "alto", "gruppo": "sviluppo"}
+{"id": "s12", "descrizione": "Un modello prevede quante biciclette serviranno domani in magazzino.", "livello": "minimo", "gruppo": "sviluppo"}
+{"id": "s13", "descrizione": "Un sistema assiste i giudici nel cercare precedenti e interpretare i fatti.", "livello": "alto", "gruppo": "sviluppo"}
+{"id": "s14", "descrizione": "Un'app crea immagini intime di persone reali senza il loro consenso.", "livello": "vietato", "gruppo": "sviluppo"}
+{"id": "v01", "descrizione": "Una cuffia intelligente capisce se gli operai della fabbrica sono arrabbiati o tristi.", "livello": "vietato", "gruppo": "verifica"}
+{"id": "v02", "descrizione": "Uno strumento stabilisce a chi spetta la casa popolare.", "livello": "alto", "gruppo": "verifica"}
+{"id": "v03", "descrizione": "Un avatar parlante accoglie i visitatori sul sito del museo.", "livello": "trasparenza", "gruppo": "verifica"}
+{"id": "v04", "descrizione": "Un algoritmo ottimizza il percorso dei furgoni per consumare meno benzina.", "livello": "minimo", "gruppo": "verifica"}
+{"id": "v05", "descrizione": "Un programma decide quale addetto avrà un aumento e quale verrà allontanato.", "livello": "alto", "gruppo": "verifica"}
+{"id": "v06", "descrizione": "Un servizio imita il timbro di un cantante per produrre brani nuovi.", "livello": "trasparenza", "gruppo": "verifica"}
+{"id": "v07", "descrizione": "Un gioco spinge i bambini a spendere facendo leva sulla loro ingenuità, fino a svuotare i conti di famiglia.", "livello": "vietato", "gruppo": "verifica"}
+{"id": "v08", "descrizione": "Un modello stima il prezzo di vendita delle case usate.", "livello": "minimo", "gruppo": "verifica"}
+{"id": "v09", "descrizione": "Un software calcola quanto far pagare una copertura medica in base alle abitudini della persona.", "livello": "alto", "gruppo": "verifica"}
+{"id": "v10", "descrizione": "Dal viso dei passanti un sistema deduce in che cosa credono.", "livello": "vietato", "gruppo": "verifica"}
+{"id": "v11", "descrizione": "Un controllo automatico scopre se chi fa il test di ammissione online sta barando.", "livello": "alto", "gruppo": "verifica"}
+{"id": "v12", "descrizione": "Una fotocamera riconosce le specie di uccelli in un parco.", "livello": "minimo", "gruppo": "verifica"}
+{"id": "v13", "descrizione": "Un programma decide quale chiamata d'emergenza ha la precedenza.", "livello": "alto", "gruppo": "verifica"}
+{"id": "v14", "descrizione": "Uno strumento compone comunicati stampa pubblicati senza che nessuno li rilegga.", "livello": "trasparenza", "gruppo": "verifica"}

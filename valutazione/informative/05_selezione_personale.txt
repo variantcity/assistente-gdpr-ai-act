@@ -1,0 +1,10 @@
+Informativa ai candidati - Lavoro di Fantasia S.r.l.
+
+1. Titolare: Lavoro di Fantasia S.r.l., via Ipotesi 7, Bologna, tel. 051 000000.
+2. Responsabile della protezione dei dati: dpo@lavoro.example.
+3. I dati contenuti nel curriculum sono trattati per valutare la candidatura. La base giuridica è l'esecuzione di misure precontrattuali richieste dal candidato.
+4. Un software assegna alle candidature un punteggio calcolato su titoli di studio, anni di esperienza e competenze richieste dall'annuncio. Il punteggio stabilisce l'ordine di lettura; la decisione finale spetta sempre a un selezionatore, a cui il candidato può chiedere di riesaminare la valutazione.
+5. Il software è gestito negli Stati Uniti; il trasferimento avviene con le clausole contrattuali tipo della Commissione europea, di cui si può chiedere copia.
+6. I curriculum sono conservati per 12 mesi.
+7. Il candidato può esercitare i diritti previsti dagli articoli da 15 a 21 del GDPR: accesso, rettifica, cancellazione, limitazione, portabilità, opposizione. Può inoltre presentare reclamo all'autorità di controllo.
+8. Fornire i dati è facoltativo, ma in mancanza la candidatura non può essere esaminata.

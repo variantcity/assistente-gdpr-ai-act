@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.pytest_cache/
+dati/*
+!dati/html/
+dati/html/*
+!dati/html/.gitkeep

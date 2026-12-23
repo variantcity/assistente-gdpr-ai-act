@@ -1,0 +1,78 @@
+{"id": "d01", "domanda": "Entro quanto tempo devo avvisare il Garante se ci rubano dei dati?", "attesi": ["GDPR, art. 33"], "gruppo": "sviluppo"}
+{"id": "d02", "domanda": "Un hacker ha copiato le cartelle cliniche dei pazienti: devo dirlo anche a loro?", "attesi": ["GDPR, art. 34"], "gruppo": "sviluppo"}
+{"id": "d03", "domanda": "A quali condizioni si possono usare i dati sulla salute?", "attesi": ["GDPR, art. 9"], "gruppo": "sviluppo"}
+{"id": "d04", "domanda": "Voglio che un'azienda elimini tutto quello che sa di me", "attesi": ["GDPR, art. 17"], "gruppo": "sviluppo"}
+{"id": "d05", "domanda": "Posso farmi dare i miei dati da un'app per passarli a un concorrente?", "attesi": ["GDPR, art. 20"], "gruppo": "sviluppo"}
+{"id": "d06", "domanda": "Da che età un ragazzo può iscriversi a un social senza il permesso dei genitori?", "attesi": ["GDPR, art. 8"], "gruppo": "sviluppo"}
+{"id": "d07", "domanda": "Quando un'azienda è obbligata a nominare un DPO?", "attesi": ["GDPR, art. 37"], "gruppo": "sviluppo"}
+{"id": "d08", "domanda": "Il DPO può essere licenziato perché ha dato un parere scomodo?", "attesi": ["GDPR, art. 38"], "gruppo": "sviluppo"}
+{"id": "d09", "domanda": "Quanto può essere alta la multa per chi viola le regole sulla privacy?", "attesi": ["GDPR, art. 83"], "gruppo": "sviluppo"}
+{"id": "d10", "domanda": "Affidiamo le paghe a un fornitore esterno: cosa deve contenere il contratto?", "attesi": ["GDPR, art. 28"], "gruppo": "sviluppo"}
+{"id": "d11", "domanda": "Quali aziende devono tenere il registro dei trattamenti?", "attesi": ["GDPR, art. 30"], "gruppo": "sviluppo"}
+{"id": "d12", "domanda": "Prima di installare telecamere su larga scala in una piazza serve una valutazione?", "attesi": ["GDPR, art. 35"], "gruppo": "sviluppo"}
+{"id": "d13", "domanda": "Un algoritmo ha respinto il mio mutuo senza che nessuno guardasse la pratica: posso oppormi?", "attesi": ["GDPR, art. 22"], "gruppo": "sviluppo"}
+{"id": "d14", "domanda": "Posso ritirare il consenso che avevo dato?", "attesi": ["GDPR, art. 7"], "gruppo": "sviluppo"}
+{"id": "d15", "domanda": "Quanto tempo ha un'azienda per rispondere se chiedo di esercitare i miei diritti?", "attesi": ["GDPR, art. 12"], "gruppo": "sviluppo"}
+{"id": "d16", "domanda": "Voglio sapere quali informazioni su di me conserva un negozio online", "attesi": ["GDPR, art. 15"], "gruppo": "sviluppo"}
+{"id": "d17", "domanda": "Cosa va scritto nell'informativa quando raccolgo i dati direttamente dal cliente?", "attesi": ["GDPR, art. 13"], "gruppo": "sviluppo"}
+{"id": "d18", "domanda": "Ho comprato una lista di contatti da un'altra società: cosa devo comunicare a queste persone?", "attesi": ["GDPR, art. 14"], "gruppo": "sviluppo"}
+{"id": "d19", "domanda": "Posso inviare dati personali a un'azienda negli Stati Uniti?", "attesi": ["GDPR, art. 44", "GDPR, art. 45", "GDPR, art. 46", "GDPR, art. 49"], "gruppo": "sviluppo"}
+{"id": "d20", "domanda": "Quali basi giuridiche permettono di trattare dei dati?", "attesi": ["GDPR, art. 6"], "gruppo": "sviluppo"}
+{"id": "d21", "domanda": "Ricevo pubblicità indesiderata e voglio che smettano", "attesi": ["GDPR, art. 21"], "gruppo": "sviluppo"}
+{"id": "d22", "domanda": "Due società decidono insieme come usare i dati: come si dividono le responsabilità?", "attesi": ["GDPR, art. 26"], "gruppo": "sviluppo"}
+{"id": "d23", "domanda": "Ho subito un danno per una violazione della privacy: chi mi risarcisce?", "attesi": ["GDPR, art. 82"], "gruppo": "sviluppo"}
+{"id": "d24", "domanda": "Quali misure tecniche servono per proteggere i dati, per esempio la cifratura?", "attesi": ["GDPR, art. 32"], "gruppo": "sviluppo"}
+{"id": "d25", "domanda": "Per quanto tempo si possono conservare i dati?", "attesi": ["GDPR, art. 5"], "gruppo": "sviluppo"}
+{"id": "d26", "domanda": "A chi mi rivolgo se un'azienda usa male i miei dati?", "attesi": ["GDPR, art. 77", "GDPR, art. 79"], "gruppo": "sviluppo"}
+{"id": "d27", "domanda": "È vietato dare un punteggio sociale ai cittadini?", "attesi": ["AI Act, art. 5"], "gruppo": "sviluppo"}
+{"id": "d28", "domanda": "Un software che seleziona i curriculum è ad alto rischio?", "attesi": ["AI Act, allegato III"], "gruppo": "sviluppo"}
+{"id": "d29", "domanda": "Se parlo con un chatbot devono dirmi che non è una persona?", "attesi": ["AI Act, art. 50"], "gruppo": "sviluppo"}
+{"id": "d30", "domanda": "Bisogna segnalare che un video è un deepfake?", "attesi": ["AI Act, art. 50"], "gruppo": "sviluppo"}
+{"id": "d31", "domanda": "Il personale che usa strumenti di IA deve essere formato?", "attesi": ["AI Act, art. 4"], "gruppo": "sviluppo"}
+{"id": "d32", "domanda": "Quale multa rischia chi usa una pratica di IA vietata?", "attesi": ["AI Act, art. 99"], "gruppo": "sviluppo"}
+{"id": "d33", "domanda": "Da quando si applicano le regole per i sistemi ad alto rischio?", "attesi": ["AI Act, art. 113"], "gruppo": "sviluppo"}
+{"id": "d34", "domanda": "Chi sorveglia un sistema ad alto rischio deve poterlo fermare?", "attesi": ["AI Act, art. 14"], "gruppo": "sviluppo"}
+{"id": "d35", "domanda": "Cosa deve fare un ospedale che utilizza un sistema ad alto rischio comprato da altri?", "attesi": ["AI Act, art. 26"], "gruppo": "sviluppo"}
+{"id": "d36", "domanda": "I dati usati per addestrare un modello devono essere privi di errori e rappresentativi?", "attesi": ["AI Act, art. 10"], "gruppo": "sviluppo"}
+{"id": "d37", "domanda": "Posso usare dati sensibili per correggere le discriminazioni di un algoritmo?", "attesi": ["AI Act, art. 4 bis"], "gruppo": "sviluppo"}
+{"id": "d38", "domanda": "Un ente pubblico deve valutare gli effetti sui diritti prima di usare un sistema ad alto rischio?", "attesi": ["AI Act, art. 27"], "gruppo": "sviluppo"}
+{"id": "d39", "domanda": "Cosa deve documentare chi sviluppa un grande modello linguistico generico?", "attesi": ["AI Act, art. 53", "AI Act, allegato XI"], "gruppo": "sviluppo"}
+{"id": "d40", "domanda": "Quando un modello di IA presenta un rischio sistemico?", "attesi": ["AI Act, art. 51", "AI Act, allegato XIII"], "gruppo": "sviluppo"}
+{"id": "d41", "domanda": "Un sistema di IA ha causato un incidente grave: chi va avvisato?", "attesi": ["AI Act, art. 73"], "gruppo": "sviluppo"}
+{"id": "d42", "domanda": "Ho diritto a una spiegazione se un'IA ha influito su una decisione che mi riguarda?", "attesi": ["AI Act, art. 86"], "gruppo": "sviluppo"}
+{"id": "d43", "domanda": "Una start-up può provare il suo sistema in un ambiente controllato dall'autorità?", "attesi": ["AI Act, art. 57", "AI Act, art. 58"], "gruppo": "sviluppo"}
+{"id": "d44", "domanda": "Che cosa si intende per deployer?", "attesi": ["AI Act, art. 3"], "gruppo": "sviluppo"}
+{"id": "d45", "domanda": "Un sistema usato solo per scopi militari deve rispettare il regolamento?", "attesi": ["AI Act, art. 2"], "gruppo": "sviluppo"}
+{"id": "d46", "domanda": "È permesso riconoscere le emozioni dei dipendenti sul lavoro?", "attesi": ["AI Act, art. 5"], "gruppo": "sviluppo"}
+{"id": "d47", "domanda": "Qual è l'aliquota IVA sui libri in Italia?", "attesi": [], "gruppo": "sviluppo"}
+{"id": "d48", "domanda": "Quanti giorni di ferie spettano a un lavoratore dipendente?", "attesi": [], "gruppo": "sviluppo"}
+{"id": "d49", "domanda": "Entro quanto tempo va notificato un incidente secondo la direttiva NIS2?", "attesi": [], "gruppo": "sviluppo"}
+{"id": "d50", "domanda": "Quanti anni dura il diritto d'autore su un romanzo?", "attesi": [], "gruppo": "sviluppo"}
+{"id": "d51", "domanda": "Come si apre una partita IVA?", "attesi": [], "gruppo": "sviluppo"}
+{"id": "d52", "domanda": "Qual è la pena prevista dal codice penale per l'accesso abusivo a un sistema informatico?", "attesi": [], "gruppo": "sviluppo"}
+{"id": "d53", "domanda": "Quanto preavviso devo dare per lasciare un appartamento in affitto?", "attesi": [], "gruppo": "sviluppo"}
+{"id": "d54", "domanda": "Quali documenti servono per brevettare un algoritmo?", "attesi": [], "gruppo": "sviluppo"}
+{"id": "v01", "domanda": "Il mio ex datore di lavoro ha ancora il mio indirizzo vecchio: può sistemarlo?", "attesi": ["GDPR, art. 16"], "gruppo": "verifica"}
+{"id": "v02", "domanda": "Mentre discutiamo se i dati sono giusti, possono smettere di usarli?", "attesi": ["GDPR, art. 18"], "gruppo": "verifica"}
+{"id": "v03", "domanda": "Una ditta americana che vende in Italia deve seguire queste norme?", "attesi": ["GDPR, art. 3"], "gruppo": "verifica"}
+{"id": "v04", "domanda": "La rubrica del mio telefono personale è soggetta alla legge?", "attesi": ["GDPR, art. 2"], "gruppo": "verifica"}
+{"id": "v05", "domanda": "Un comune può scegliere come DPO un dipendente che dirige l'ufficio informatico?", "attesi": ["GDPR, art. 37", "GDPR, art. 38"], "gruppo": "verifica"}
+{"id": "v06", "domanda": "Quali sono le mansioni di chi fa il DPO?", "attesi": ["GDPR, art. 39"], "gruppo": "verifica"}
+{"id": "v07", "domanda": "La valutazione dice che il pericolo resta elevato: devo chiedere un parere prima di partire?", "attesi": ["GDPR, art. 36"], "gruppo": "verifica"}
+{"id": "v08", "domanda": "Come faccio a progettare un sito che raccolga solo il minimo indispensabile?", "attesi": ["GDPR, art. 25"], "gruppo": "verifica"}
+{"id": "v09", "domanda": "Un partito può sapere se sono iscritto al sindacato?", "attesi": ["GDPR, art. 9"], "gruppo": "verifica"}
+{"id": "v10", "domanda": "Il casellario giudiziale dei candidati si può archiviare?", "attesi": ["GDPR, art. 10"], "gruppo": "verifica"}
+{"id": "v11", "domanda": "Un'associazione può fare causa al posto mio?", "attesi": ["GDPR, art. 80"], "gruppo": "verifica"}
+{"id": "v12", "domanda": "Una multinazionale con sedi in cinque Stati: quale autorità se ne occupa?", "attesi": ["GDPR, art. 56"], "gruppo": "verifica"}
+{"id": "v13", "domanda": "I giornalisti devono rispettare tutte queste regole?", "attesi": ["GDPR, art. 85"], "gruppo": "verifica"}
+{"id": "v14", "domanda": "Il capo può leggere i dati dei lavoratori? Gli Stati possono fissare regole proprie?", "attesi": ["GDPR, art. 88"], "gruppo": "verifica"}
+{"id": "v15", "domanda": "Quali registrazioni deve produrre da solo un sistema ad alto rischio?", "attesi": ["AI Act, art. 12", "AI Act, art. 19"], "gruppo": "verifica"}
+{"id": "v16", "domanda": "Che manuale d'uso va consegnato a chi compra un sistema ad alto rischio?", "attesi": ["AI Act, art. 13"], "gruppo": "verifica"}
+{"id": "v17", "domanda": "Il prodotto deve resistere agli attacchi informatici e dare risultati precisi?", "attesi": ["AI Act, art. 15"], "gruppo": "verifica"}
+{"id": "v18", "domanda": "Se rivendo con il mio marchio un sistema fatto da altri, divento io il responsabile?", "attesi": ["AI Act, art. 25"], "gruppo": "verifica"}
+{"id": "v19", "domanda": "Serve un bollino europeo per vendere un sistema ad alto rischio?", "attesi": ["AI Act, art. 48", "AI Act, art. 47"], "gruppo": "verifica"}
+{"id": "v20", "domanda": "Dove vanno iscritti i sistemi ad alto rischio prima della vendita?", "attesi": ["AI Act, art. 49", "AI Act, art. 71"], "gruppo": "verifica"}
+{"id": "v21", "domanda": "Come si individuano e si riducono i pericoli durante tutta la vita del sistema?", "attesi": ["AI Act, art. 9"], "gruppo": "verifica"}
+{"id": "v22", "domanda": "Un programma che decide chi entra all'università è ad alto rischio?", "attesi": ["AI Act, allegato III"], "gruppo": "verifica"}
+{"id": "v23", "domanda": "Un'IA che valuta se concedere un prestito è ad alto rischio?", "attesi": ["AI Act, allegato III"], "gruppo": "verifica"}
+{"id": "v24", "domanda": "Chi vende il sistema deve continuare a seguirlo dopo averlo consegnato?", "attesi": ["AI Act, art. 72"], "gruppo": "verifica"}
